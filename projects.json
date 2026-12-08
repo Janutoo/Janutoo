@@ -1,0 +1,51 @@
+{
+  "categories": [
+    {"id": "bots", "title": "🤖 Bots & automation", "radar": "bots"},
+    {"id": "tools", "title": "🛠️ Developer tools", "radar": "tools"},
+    {"id": "devops", "title": "☁️ DevOps & cloud", "radar": "devops"},
+    {"id": "web", "title": "🌐 Web, mobile & games", "radar": "web"}
+  ],
+  "projects": [
+    {
+      "name": "car-auction-radar", "category": "bots", "emoji": "🚗", "featured": true, "spotlight": true,
+      "url": "https://github.com/Janutoo/car-auction-radar",
+      "tagline": "bot 24/7 · bid.cars · Copart · IAAI",
+      "description": "Telegram bot that watches bid.cars, Copart and IAAI and posts matching cars to forum topics. Precise filters, VIN decoding, live ship tracking, admin commands and community moderation. Runs 24/7 on a VPS.",
+      "stack": ["Python", "Playwright", "Telegram", "SQLite"]
+    },
+    {
+      "name": "Job offers bot", "category": "bots", "emoji": "💼", "status": "soon",
+      "description": "Bot that finds job offers that match my filters and sends them to me."
+    },
+    {
+      "name": "Google Maps leads finder", "category": "bots", "emoji": "📍", "status": "soon",
+      "description": "Bot that finds potential clients on Google Maps."
+    },
+    {
+      "name": "git-detective", "category": "tools", "emoji": "🔍", "featured": true,
+      "url": "https://github.com/Janutoo/git-detective",
+      "tagline": "Git hotspots · CLI + REST API",
+      "description": "Analyzes Git history: change hotspots, contributor activity and files that change together. JSON and Markdown reports plus a local REST API that keeps report history in SQLite.",
+      "stack": ["Python", "Typer", "pytest", "GitHub Actions"]
+    },
+    {
+      "name": "devops-cloud-project", "category": "devops", "emoji": "📋", "featured": true,
+      "url": "https://github.com/Janutoo/devops-cloud-project",
+      "tagline": "Flask app · Docker · CI/CD to a server",
+      "description": "TaskFlow: a task manager with calendar planning, recurring tasks and projects, shipped through a CI/CD pipeline that builds, publishes and deploys a Docker image.",
+      "stack": ["Flask", "Docker", "GitHub Actions"]
+    },
+    {
+      "name": "recruitment-ads", "category": "web", "emoji": "🎮",
+      "url": "https://github.com/Janutoo/recruitment-ads",
+      "description": "Two rich media ads: a mobile tap-to-jump game and an animated desktop skin, with tests, a bot that plays the whole level and a 3 MB weight budget.",
+      "stack": ["JavaScript", "GSAP", "HTML5"]
+    },
+    {
+      "name": "snakeproject", "category": "web", "emoji": "🐍",
+      "url": "https://github.com/Janutoo/snakeproject",
+      "description": "Snake game for mobile and the web.",
+      "stack": ["TypeScript", "React Native", "Expo"]
+    }
+  ]
+}
