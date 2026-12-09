@@ -18,8 +18,11 @@
       "description": "Bot that finds job offers that match my filters and sends them to me."
     },
     {
-      "name": "Google Maps leads finder", "category": "bots", "emoji": "📍", "status": "soon",
-      "description": "Bot that finds potential clients on Google Maps."
+      "name": "lead-hunter", "category": "bots", "emoji": "📍", "featured": true,
+      "url": "https://github.com/Janutoo/lead-hunter",
+      "tagline": "OSM + Overture · website check · PL/EN",
+      "description": "Finds local businesses in Poland that may need a website. Pulls places from OpenStreetMap and Overture Maps, removes duplicates, checks each website safely, scores leads 0–100 with an explanation and exports to Excel or CSV.",
+      "stack": ["FastAPI", "Next.js", "SQLite", "Docker"]
     },
     {
       "name": "git-detective", "category": "tools", "emoji": "🔍", "featured": true,
