@@ -40,18 +40,6 @@
       "tagline": "Flask app · Docker · CI/CD to a server",
       "description": "TaskFlow: a task manager with calendar planning, recurring tasks and projects, shipped through a CI/CD pipeline that builds, publishes and deploys a Docker image.",
       "stack": ["Flask", "Docker", "GitHub Actions"]
-    },
-    {
-      "name": "recruitment-ads", "category": "web", "emoji": "🎮",
-      "url": "https://github.com/Janutoo/recruitment-ads",
-      "description": "Two rich media ads: a mobile tap-to-jump game and an animated desktop skin, with tests, a bot that plays the whole level and a 3 MB weight budget.",
-      "stack": ["JavaScript", "GSAP", "HTML5"]
-    },
-    {
-      "name": "snakeproject", "category": "web", "emoji": "🐍",
-      "url": "https://github.com/Janutoo/snakeproject",
-      "description": "Snake game for mobile and the web.",
-      "stack": ["TypeScript", "React Native", "Expo"]
     }
   ]
 }

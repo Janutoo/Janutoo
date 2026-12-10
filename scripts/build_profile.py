@@ -58,9 +58,9 @@ def theme_css(extra: str = "") -> str:
 
 # ---------------------------------------------------------------- stack (bento cards)
 STACK_GROUPS = [
-    ("⌨️", "Languages", ["Python", "TypeScript", "JavaScript", "Java", "C", "C++"]),
+    ("⌨️", "Languages", ["Python", "TypeScript", "JavaScript", "Java"]),
     ("🎨", "Frontend", ["React", "Next.js", "React Native", "HTML5", "CSS"]),
-    ("🗄️", "Backend & data", ["Node.js", "FastAPI", "Flask", "PostgreSQL", "SQLAlchemy", "REST APIs", "Headless CMS"]),
+    ("🗄️", "Backend & data", ["Node.js", "FastAPI", "Flask", "PostgreSQL", "REST APIs"]),
     ("🧪", "Testing", ["pytest", "Jest", "Vitest", "Playwright"]),
     ("🐳", "DevOps & cloud", ["Docker", "GitHub Actions", "CI/CD", "AWS", "Terraform", "Linux", "Git"]),
 ]

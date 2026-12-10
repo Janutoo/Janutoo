@@ -15,8 +15,7 @@
 
 ## ⭐ Featured: car-auction-radar
 
-<p align="center">Telegram bot that watches <b>bid.cars, Copart and IAAI</b> 24/7 and posts matching cars to forum topics, with VIN decoding and live ship tracking.<br>
-<a href="https://github.com/Janutoo/car-auction-radar"><b>→ github.com/Janutoo/car-auction-radar</b></a></p>
+<p align="center">Telegram bot that watches <b>bid.cars, Copart and IAAI</b> 24/7 and posts matching cars to forum topics, with VIN decoding and live ship tracking.</p>
 
 <p align="center">
   <a href="https://github.com/Janutoo/car-auction-radar"><img src="assets/telegram.svg" alt="Demo: car-auction-radar scans bid.cars, Copart and IAAI, posts a matching car to a Telegram topic, and decodes the VIN on tap" width="100%" /></a>
@@ -27,7 +26,7 @@
 ## 🚀 More projects
 
 <!-- PROJECTS:START -->
-<p align="center">🤖 Bots &amp; automation <b>2</b> · 🛠️ Developer tools <b>1</b> · ☁️ DevOps &amp; cloud <b>1</b> · 🌐 Web, mobile &amp; games <b>2</b></p>
+<p align="center">🤖 Bots &amp; automation <b>2</b> · 🛠️ Developer tools <b>1</b> · ☁️ DevOps &amp; cloud <b>1</b></p>
 
 <table>
   <tr>
@@ -37,10 +36,6 @@
   <tr>
     <td width="50%"><a href="https://github.com/Janutoo/git-detective"><img src="assets/cards/git-detective.svg" alt="git-detective" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/Janutoo/devops-cloud-project"><img src="assets/cards/devops-cloud-project.svg" alt="devops-cloud-project" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/Janutoo/recruitment-ads"><img src="assets/cards/recruitment-ads.svg" alt="recruitment-ads" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Janutoo/snakeproject"><img src="assets/cards/snakeproject.svg" alt="snakeproject" width="100%" /></a></td>
   </tr>
 </table>
 <!-- PROJECTS:END -->
