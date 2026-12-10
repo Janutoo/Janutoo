@@ -14,8 +14,11 @@
       "stack": ["Python", "Playwright", "Telegram", "SQLite"]
     },
     {
-      "name": "Job offers bot", "category": "bots", "emoji": "💼", "status": "soon",
-      "description": "Bot that finds job offers that match my filters and sends them to me."
+      "name": "job-radar", "category": "bots", "emoji": "💼", "featured": true,
+      "url": "https://github.com/Janutoo/job-radar",
+      "tagline": "6 job boards · any level · HTML or Telegram",
+      "description": "Collects IT job offers from six Polish job boards every morning at the levels you choose, from internship to senior. Filters by remote, hybrid or office work in any of the 18 voivodeship capitals and by contract type (B2B, employment, mandate, internship), merges duplicates and delivers an offline HTML report or a Telegram summary.",
+      "stack": ["Python", "cron", "Telegram", "GitHub Actions"]
     },
     {
       "name": "lead-hunter", "category": "bots", "emoji": "📍", "featured": true,

@@ -27,24 +27,22 @@
 ## 🚀 More projects
 
 <!-- PROJECTS:START -->
-<p align="center">🤖 Bots &amp; automation <b>1</b> · 🛠️ Developer tools <b>1</b> · ☁️ DevOps &amp; cloud <b>1</b> · 🌐 Web, mobile &amp; games <b>2</b></p>
+<p align="center">🤖 Bots &amp; automation <b>2</b> · 🛠️ Developer tools <b>1</b> · ☁️ DevOps &amp; cloud <b>1</b> · 🌐 Web, mobile &amp; games <b>2</b></p>
 
 <table>
   <tr>
+    <td width="50%"><a href="https://github.com/Janutoo/job-radar"><img src="assets/cards/job-radar.svg" alt="job-radar" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/Janutoo/lead-hunter"><img src="assets/cards/lead-hunter.svg" alt="lead-hunter" width="100%" /></a></td>
+  </tr>
+  <tr>
     <td width="50%"><a href="https://github.com/Janutoo/git-detective"><img src="assets/cards/git-detective.svg" alt="git-detective" width="100%" /></a></td>
-  </tr>
-  <tr>
     <td width="50%"><a href="https://github.com/Janutoo/devops-cloud-project"><img src="assets/cards/devops-cloud-project.svg" alt="devops-cloud-project" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/Janutoo/recruitment-ads"><img src="assets/cards/recruitment-ads.svg" alt="recruitment-ads" width="100%" /></a></td>
   </tr>
   <tr>
+    <td width="50%"><a href="https://github.com/Janutoo/recruitment-ads"><img src="assets/cards/recruitment-ads.svg" alt="recruitment-ads" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/Janutoo/snakeproject"><img src="assets/cards/snakeproject.svg" alt="snakeproject" width="100%" /></a></td>
-    <td width="50%"></td>
   </tr>
 </table>
-
-<p align="center">🔜 <b>Coming soon:</b> 💼 <b>Job offers bot</b></p>
 <!-- PROJECTS:END -->
 
 ## 🛰️ Mission control
